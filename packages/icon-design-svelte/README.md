@@ -18,22 +18,22 @@ pnpm add @ibaldo/icons-svelte
 
 ```svelte
 <script>
-  import { UserHead1, AddPlus1, Settings } from '@ibaldo/icons-svelte';
+  import { User, Plus, Gear } from '@ibaldo/icons-svelte';
 </script>
 
-<UserHead1 />
-<AddPlus1 size={32} />
-<Settings color="#333" strokeWidth={2} />
+<User />
+<Plus size={32} />
+<Gear color="#333" strokeWidth={2} />
 ```
 
 ### Import from specific path
 
 ```svelte
 <script>
-  import UserHead1 from '@ibaldo/icons-svelte/icons/UserHead1.svelte';
+  import User from '@ibaldo/icons-svelte/icons/User.svelte';
 </script>
 
-<UserHead1 />
+<User />
 ```
 
 ## Props
@@ -54,31 +54,31 @@ All other props are spread to the underlying `<svg>` element via `{...$$restProp
 ### Basic usage
 
 ```svelte
-<UserHead1 />
+<User />
 ```
 
 ### Custom size
 
 ```svelte
-<UserHead1 size={48} />
+<User size={48} />
 ```
 
 ### Custom color
 
 ```svelte
-<UserHead1 color="#6366f1" />
+<User color="#6366f1" />
 ```
 
 ### Custom stroke width
 
 ```svelte
-<UserHead1 strokeWidth={2} />
+<User strokeWidth={2} />
 ```
 
 ### With Tailwind classes
 
 ```svelte
-<UserHead1 class="w-8 h-8 text-blue-500 hover:text-blue-700" />
+<User class="w-8 h-8 text-blue-500 hover:text-blue-700" />
 ```
 
 ## Svelte 5 Compatibility

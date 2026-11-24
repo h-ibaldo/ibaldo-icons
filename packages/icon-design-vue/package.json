@@ -1,6 +1,6 @@
 {
   "name": "@ibaldo/icons-vue",
-  "version": "0.1.15",
+  "version": "1.0.0",
   "description": "Vue 3 components for Ibaldo Icons - A line-based icon library with variations, not conclusions",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
@@ -28,7 +28,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/h-ibaldo/primor-icons.git",
+    "url": "git+https://github.com/h-ibaldo/ibaldo-icons.git",
     "directory": "packages/icon-design-vue"
   },
   "keywords": [
@@ -45,5 +45,12 @@
   "license": "MIT",
   "peerDependencies": {
     "vue": ">=3.0.0"
+  },
+  "homepage": "https://icons.ibald.ooo",
+  "bugs": {
+    "url": "https://github.com/h-ibaldo/ibaldo-icons/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
