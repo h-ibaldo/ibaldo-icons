@@ -11,16 +11,16 @@
 </script>
 
 <svelte:head>
-    <title>MCP · Ibaldo Icons</title>
-    <meta name="description" content="Connect Ibaldo Icons to Claude, Cursor or VS Code. Your AI agent searches 6,325 hand-drawn icons and gets the exact SVG or import code. Free, no key." />
+    <title>Give your agent taste · Ibaldo Icons</title>
+    <meta name="description" content="Your AI has no taste in icons. Connect Ibaldo Icons to Claude, Cursor or VS Code and your agent picks from 6,325 hand-drawn icons, with working code. Free, no key." />
 </svelte:head>
 
 <div class="pb-4 pt-12 px-4 sm:px-14 w-full max-w-4xl mx-auto leading-[1.8] text-2xl font-book">
 
-    <h1 class="text-2xl font-semibold mb-4">Icons for AI agents</h1>
+    <h1 class="text-2xl font-semibold mb-4">Give your agent taste</h1>
 
-    <p class="mb-4">When AI builds an interface, it guesses icon names. It invents icons that don't exist, mixes styles, and picks the first generic shape.</p>
-    <p class="mb-8">Ibaldo Icons gives your agent a map. Connect the MCP, ask in plain words, and it gets the right icon with working code.</p>
+    <p class="mb-4">Left alone, AI picks icons the way it picks everything: the most average option it has seen. The same few shapes, in every app it builds. Sometimes it invents a name that doesn't exist, and the build breaks.</p>
+    <p class="mb-8">Ibaldo Icons gives it something better to choose from. 6,325 hand-drawn icons, each one named, described and tagged, so your agent finds the right one by meaning. It does the searching. You keep the taste.</p>
 
     <h2 class="font-semibold mb-2">Connect</h2>
 
@@ -40,15 +40,15 @@
 
     <p class="mb-8">Free. No account, no key, nothing to install.</p>
 
-    <h2 class="font-semibold mb-2">Why agents choose Ibaldo Icons</h2>
+    <h2 class="font-semibold mb-2">What your agent gets</h2>
 
-    <p class="mb-4"><span class="font-semibold">Every icon is described.</span> 6,325 icons, each with a plain description, tags and a category. Written so an agent can search by meaning, not by luck.</p>
-    <p class="mb-4"><span class="font-semibold">Names that don't break.</span> Clear names, and old names keep working. Code an agent writes never imports an icon that isn't there.</p>
-    <p class="mb-4"><span class="font-semibold">One hand, one style.</span> Every icon is drawn by the same designer, so whatever the agent picks fits the rest of your interface.</p>
-    <p class="mb-4"><span class="font-semibold">Options, not guesses.</span> Many ideas have several designs. Your agent can show you the variations instead of deciding for you.</p>
-    <p class="mb-8"><span class="font-semibold">Ready for your stack.</span> SVG, or components for React, Svelte, Vue and React Native, with the exact import line.</p>
+    <p class="mb-4"><span class="font-semibold">Opinions, not defaults.</span> Many ideas exist in several designs. Your agent shows you the options instead of settling for the first one.</p>
+    <p class="mb-4"><span class="font-semibold">One hand.</span> Every icon is drawn by the same designer. Whatever your agent picks, it fits the rest.</p>
+    <p class="mb-4"><span class="font-semibold">Words it understands.</span> Every icon has a plain description and tags. Your agent searches by meaning, not by guessing file names.</p>
+    <p class="mb-4"><span class="font-semibold">Names that hold.</span> Real names, and old names keep working. No imports of icons that don't exist.</p>
+    <p class="mb-8"><span class="font-semibold">Code it can paste.</span> SVG, or the exact import for React, Svelte, Vue and React Native.</p>
 
-    <h2 class="font-semibold mb-2">What your agent can do</h2>
+    <h2 class="font-semibold mb-2">Under the hood</h2>
 
     <p class="mb-4"><code class={code}>search_icons</code> finds icons from plain words.</p>
     <p class="mb-4"><code class={code}>get_icon</code> returns the SVG, or the import and usage code for each package.</p>
@@ -57,9 +57,9 @@
 
     <h2 class="font-semibold mb-2">Try asking</h2>
 
-    <p class="mb-4">“Add a notification bell with a clock to the header, using Ibaldo Icons.”</p>
-    <p class="mb-4">“Show me three different settings icons from Ibaldo Icons and use the simplest.”</p>
-    <p class="mb-8">“Replace the icons in this sidebar with Ibaldo Icons that match their labels.”</p>
+    <p class="mb-4">“Our sidebar icons look generic. Replace them with Ibaldo Icons that match the labels.”</p>
+    <p class="mb-4">“Show me every bell in Ibaldo Icons and pick the one that fits a calm app.”</p>
+    <p class="mb-8">“Add a settings icon from Ibaldo Icons. Not the usual gear. Show me what else there is.”</p>
 
     <p class="mb-8">Listed in the official MCP Registry as <code class={code}>io.github.h-ibaldo/ibaldo-icons</code>.</p>
 </div>

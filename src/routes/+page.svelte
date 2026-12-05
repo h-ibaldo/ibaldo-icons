@@ -437,8 +437,8 @@
 </script>
 
 <svelte:head>
-    <title>Ibaldo Icons · The icon library made to be chosen by AI</title>
-    <meta name="description" content="6,325 hand-drawn line icons, each named, described and tagged so AI agents can find the right one. Free MCP server for Claude, Cursor and VS Code, plus React, Svelte, Vue and React Native packages." />
+    <title>Ibaldo Icons · Your AI has no taste in icons. Lend it yours.</title>
+    <meta name="description" content="6,325 hand-drawn, opinionated line icons your AI agent can actually search. Free MCP for Claude, Cursor and VS Code. Packages for React, Svelte, Vue and React Native." />
 </svelte:head>
 
 <style>
@@ -740,7 +740,7 @@
                       <div class="hero-text-cols flex items-center justify-center text-center sm:p-4 text-grid-cell" style="grid-column: span {heroSpan};">
                         <p class="text-sm font-normal leading-relaxed text-black text-center">
                           <a class="text-inherit hover:text-indigo-500 transition-all duration-200 ease-in-out" href="{base}/mcp">
-                            Icons made to be chosen by AI. <br>Hand-drawn, described and searchable. <br>Connect the MCP and ask in plain words.
+                            Your AI has no taste in icons. <br>Lend it yours. <br>Hand-drawn, opinionated, readable by agents.
                           </a>
                         </p>
                       </div>

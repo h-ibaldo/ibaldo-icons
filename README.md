@@ -1,6 +1,6 @@
 # Ibaldo Icons
 
-**The icon library made to be chosen by AI.** 6,325 hand-drawn line icons. Each one has a clear name, a plain description and tags, so AI agents find the right icon instead of guessing names.
+**Your AI has no taste in icons. Lend it yours.** 6,325 hand-drawn, opinionated line icons. Each one is named, described and tagged, so AI agents find the right icon by meaning instead of grabbing the most average one or guessing names.
 
 - Site: https://icons.ibald.ooo
 - MCP server (free, no key): `https://icons.ibald.ooo/mcp` · [how to connect](https://icons.ibald.ooo/mcp)

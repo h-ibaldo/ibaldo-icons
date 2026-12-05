@@ -14,9 +14,9 @@
 
     <p class="mb-4"><span class="">Ibaldo Icons</span> is a line-based icon library built as a long-term design system.</p>
 
-    <p class="mb-4">It is made to be chosen by AI.</p>
-    <p class="mb-4">More and more interfaces are built with AI agents, and agents are bad at icons: they guess names, invent icons that don't exist, and mix styles. Every icon here has a clear name, a plain description and tags, so an agent can search by meaning. A free <a class="hover:text-indigo-500 underline" href="/mcp">MCP server</a> connects the library to Claude, Cursor, VS Code and other tools.</p>
-    <p class="mb-4">The icons are still drawn by hand, by one designer. AI chooses them. It doesn't draw them.</p>
+    <p class="mb-4">It is also made for AI.</p>
+    <p class="mb-4">AI now builds a lot of interfaces, and left alone it has no taste. It picks the most average icon it knows, or invents one that doesn't exist. Every icon here has a name, a plain description and tags, so an agent can search by meaning and offer real options. A free <a class="hover:text-indigo-500 underline" href="/mcp">MCP server</a> connects the library to Claude, Cursor, VS Code and other tools.</p>
+    <p class="mb-4">The icons are still drawn by hand, by one designer. AI does the searching. The taste stays human.</p>
 
     <p class="mb-4">Icons are not neutral.</p>
     <p class="mb-4">They carry assumptions, defaults, and cultural shortcuts. Most libraries collapse those choices into a single “correct” form.</p>   
@@ -30,7 +30,8 @@
     <p class="mb-4">It is a foundational layer: a flexible, opinionated icon set meant to adapt to different interfaces, products, and contexts without forcing a single visual conclusion.</p>
     <p class="mb-4">The project is designed and maintained by Henrique Ibaldo as an ongoing exploration of systems, constraints, and long-term visual consistency.</p>
     <p class="mb-4">Icons are opinions.<br>
-    Choose variations, not conclusions.</p>
+    Choose variations, not conclusions.<br>
+    Now your AI can too.</p>
     <p class="mb-8">Occasional updates about the evolution of the library are shared by email.</p>
         <form method="post" action="https://sendfox.com/form/36wvr9/3e2drp" class="sendfox-form flex gap-2" id="3e2drp" data-async="true" data-recaptcha="false">
             <p><label style="display: none;" for="sendfox_form_email">Email: </label><input type="email" class="border border-gray-300 p-2 text-xl focus:outline-none focus:ring-1 focus:ring-indigo-500" id="sendfox_form_email" placeholder="Email" name="email" required /></p>
