@@ -1,3 +1,7 @@
+<svelte:head>
+    <title>Privacy · Ibaldo Icons</title>
+</svelte:head>
+
 <div class="pb-4 pt-12 px-4 sm:px-14 w-full max-w-4xl mx-auto leading-[1.8] text-sm">
     <h1 class="text-2xl font-semibold mb-1">Privacy Policy</h1>
 

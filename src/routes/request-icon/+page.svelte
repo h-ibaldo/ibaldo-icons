@@ -1,3 +1,7 @@
+<svelte:head>
+    <title>Request an icon · Ibaldo Icons</title>
+</svelte:head>
+
 <script>
     // Requests are public posts on X: they spread the library, and likes
     // decide what gets drawn first.
