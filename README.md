@@ -1,6 +1,20 @@
-# Ibaldo Icons - Automated Icon Processing System
+# Ibaldo Icons
 
-Professional icon library with AI-powered metadata generation and automated component building.
+**The icon library made to be chosen by AI.** 6,325 hand-drawn line icons. Each one has a clear name, a plain description and tags, so AI agents find the right icon instead of guessing names.
+
+- Site: https://icons.ibald.ooo
+- MCP server (free, no key): `https://icons.ibald.ooo/mcp` · [how to connect](https://icons.ibald.ooo/mcp)
+- Packages: `@ibaldo/icons-react`, `@ibaldo/icons-svelte`, `@ibaldo/icons-vue`, `@ibaldo/icons-react-native`
+
+```bash
+claude mcp add --transport http ibaldo-icons https://icons.ibald.ooo/mcp
+```
+
+---
+
+## Processing pipeline
+
+Icon library with AI-powered metadata generation and automated component building.
 
 ## 🚀 Quick Start
 

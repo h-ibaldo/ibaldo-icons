@@ -12,7 +12,7 @@
 
     <h1 class="text-2xl font-semibold mb-4">Packages</h1>
 
-    <p class="mb-4">Ibaldo Icons is available as framework components for React, Svelte, Vue and React Native.</p>
+    <p class="mb-4">Ibaldo Icons is available as framework components for React, Svelte, Vue and React Native. Using an AI agent? <a class="hover:text-indigo-500 underline" href="/mcp">Connect the MCP</a> and it writes the imports for you.</p>
     <p class="mb-4">Each package ships the full icon set as individual components — tree-shakeable, typed, and ready to use.</p>
 
     <h2 class="font-semibold mb-2 mt-8">React</h2>
@@ -144,7 +144,7 @@ import Play from '@ibaldo/icons-react/icons/Play';</code></pre>
 
     <h2 id="mcp" class="font-semibold mb-2 mt-8">AI agents (MCP)</h2>
 
-    <p class="mb-4">Ibaldo Icons has a hosted MCP server, so AI agents like Claude and Cursor can search the library and get the exact icon instead of guessing names. Nothing to install, no key. It is read-only.</p>
+    <p class="mb-4">Ibaldo Icons has a hosted MCP server, so AI agents like Claude and Cursor can search the library and get the exact icon instead of guessing names. Nothing to install, no key. It is read-only. <a class="hover:text-indigo-500 underline" href="/mcp">More about the MCP</a>.</p>
 
     <pre class="text-base bg-gray-100 p-4 overflow-x-auto mb-4 leading-relaxed"><code>{MCP_URL}</code></pre>
 

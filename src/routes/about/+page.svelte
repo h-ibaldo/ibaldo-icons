@@ -14,6 +14,10 @@
 
     <p class="mb-4"><span class="">Ibaldo Icons</span> is a line-based icon library built as a long-term design system.</p>
 
+    <p class="mb-4">It is made to be chosen by AI.</p>
+    <p class="mb-4">More and more interfaces are built with AI agents, and agents are bad at icons: they guess names, invent icons that don't exist, and mix styles. Every icon here has a clear name, a plain description and tags, so an agent can search by meaning. A free <a class="hover:text-indigo-500 underline" href="/mcp">MCP server</a> connects the library to Claude, Cursor, VS Code and other tools.</p>
+    <p class="mb-4">The icons are still drawn by hand, by one designer. AI chooses them. It doesn't draw them.</p>
+
     <p class="mb-4">Icons are not neutral.</p>
     <p class="mb-4">They carry assumptions, defaults, and cultural shortcuts. Most libraries collapse those choices into a single “correct” form.</p>   
 
