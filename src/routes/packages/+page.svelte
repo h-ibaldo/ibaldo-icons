@@ -1,3 +1,7 @@
+<svelte:head>
+    <title>Packages · Ibaldo Icons</title>
+</svelte:head>
+
 <script>
     // One-click installs for the hosted MCP server
     const MCP_NAME = 'ibaldo-icons';

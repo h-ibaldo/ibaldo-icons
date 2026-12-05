@@ -1,3 +1,7 @@
+<svelte:head>
+    <title>About · Ibaldo Icons</title>
+</svelte:head>
+
 <style>
     #submit-button {
         transition: background-color 0.2s ease-in-out !important;

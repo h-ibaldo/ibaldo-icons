@@ -1,3 +1,7 @@
+<svelte:head>
+    <title>Terms · Ibaldo Icons</title>
+</svelte:head>
+
 <script>
     import { base } from '$app/paths';
 </script>
