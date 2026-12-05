@@ -251,37 +251,19 @@
         transform: translate3d(50px, 0, 0);
     }
 
-    .nav-links.hide a:nth-child(1) {
-        transition-delay: 0.4s, 0.4s;
-    }
-    .nav-links.hide a:nth-child(2) {
-        transition-delay: 0.3s, 0.3s;
-    }
-    .nav-links.hide a:nth-child(3) {
-        transition-delay: 0.2s, 0.2s;
-    }
-    .nav-links.hide a:nth-child(4) {
-        transition-delay: 0.1s, 0.1s;
-    }
-    .nav-links.hide a:nth-child(5) {
-        transition-delay: 0s, 0s;
-    }
+    .nav-links.hide a:nth-child(1) { transition-delay: 0.5s, 0.5s; }
+    .nav-links.hide a:nth-child(2) { transition-delay: 0.4s, 0.4s; }
+    .nav-links.hide a:nth-child(3) { transition-delay: 0.3s, 0.3s; }
+    .nav-links.hide a:nth-child(4) { transition-delay: 0.2s, 0.2s; }
+    .nav-links.hide a:nth-child(5) { transition-delay: 0.1s, 0.1s; }
+    .nav-links.hide a:nth-child(6) { transition-delay: 0s, 0s; }
 
-    .nav-links a:nth-child(1) {
-        transition-delay: 0.7s, 0.7s;
-    }
-    .nav-links a:nth-child(2) {
-        transition-delay: 0.6s, 0.6s;
-    }
-    .nav-links a:nth-child(3) {
-        transition-delay: 0.5s, 0.5s;
-    }
-    .nav-links a:nth-child(4) {
-        transition-delay: 0.4s, 0.4s;
-    }
-    .nav-links a:nth-child(5) {
-        transition-delay: 0.3s, 0.3s;
-    }
+    .nav-links a:nth-child(1) { transition-delay: 0.8s, 0.8s; }
+    .nav-links a:nth-child(2) { transition-delay: 0.7s, 0.7s; }
+    .nav-links a:nth-child(3) { transition-delay: 0.6s, 0.6s; }
+    .nav-links a:nth-child(4) { transition-delay: 0.5s, 0.5s; }
+    .nav-links a:nth-child(5) { transition-delay: 0.4s, 0.4s; }
+    .nav-links a:nth-child(6) { transition-delay: 0.3s, 0.3s; }
 
 
     .hamburger-scrolled.hidden {
@@ -289,7 +271,7 @@
         visibility: hidden;
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 1024px) {
         .mobile-only {
             display: none;
         }
@@ -299,7 +281,7 @@
         }
     }
 
-    @media (max-width: 767px) {
+    @media (max-width: 1023px) {
         .desktop-only {
             display: none;
         }
@@ -325,7 +307,7 @@
         <!-- Light / dark theme -->
         <button
             type="button"
-            class="theme-toggle text-indigo-500 hover:text-indigo-600 {isScrolled ? 'hide' : ''}"
+            class="theme-toggle desktop-only text-indigo-500 hover:text-indigo-600 {isScrolled ? 'hide' : ''}"
             on:click={toggleTheme}
             tabindex={isScrolled ? -1 : 0}
             aria-label={$theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
@@ -342,6 +324,7 @@
 
         <nav class="space-x-4 text-[0.8rem] desktop-only nav-links font-normal {isScrolled ? 'hide' : ''}" aria-label="Main navigation">
             <a href="{base}/" class="{linkClass('/')}">Icons</a>
+            <a href="{base}/mcp" class="{linkClass('/mcp')}">MCP</a>
             <a href="{base}/about" class="{linkClass('/about')}">About</a>
             <a href="{base}/packages" class="{linkClass('/packages')}">Packages</a>
             <a href="{base}/request-icon" class="{linkClass('/request-icon')}">Request icon</a>
@@ -401,8 +384,8 @@
     tabindex="-1"
     on:keydown={handleDrawerKeydown}
 >
-    <div class="flex justify-between items-center mb-8">
-        <h2 id="drawer-title" class="text-xs font-">Menu</h2>
+    <div class="flex justify-end items-center mb-8">
+        <h2 id="drawer-title" class="sr-only">Menu</h2>
         <button
             bind:this={closeButton}
             on:click={closeDrawer}
@@ -415,6 +398,7 @@
     </div>
     <nav class="flex flex-col space-y-4 text-md" aria-label="Mobile navigation">
         <a href="{base}/" class="{linkClass('/')} self-start" on:click={closeDrawer}>Icons</a>
+        <a href="{base}/mcp" class="{linkClass('/mcp')} self-start" on:click={closeDrawer}>MCP</a>
         <a href="{base}/about" class="{linkClass('/about')} self-start" on:click={closeDrawer}>About</a>
         <a href="{base}/packages" class="{linkClass('/packages')} self-start" on:click={closeDrawer}>Packages</a>
         <a href="{base}/license" class="{linkClass('/license')} self-start" on:click={closeDrawer}>License</a>

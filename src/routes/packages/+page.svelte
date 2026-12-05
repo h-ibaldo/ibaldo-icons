@@ -1,8 +1,18 @@
+<script>
+    // One-click installs for the hosted MCP server
+    const MCP_NAME = 'ibaldo-icons';
+    const MCP_URL = 'https://icons.ibald.ooo/mcp';
+    const b64 = (s) => (typeof btoa === 'function' ? btoa(s) : Buffer.from(s).toString('base64'));
+    const cursorInstall = `cursor://anysphere.cursor-deeplink/mcp/install?name=${MCP_NAME}&config=${encodeURIComponent(b64(JSON.stringify({ url: MCP_URL })))}`;
+    const vscodeLink = `vscode:mcp/install?${encodeURIComponent(JSON.stringify({ name: MCP_NAME, type: 'http', url: MCP_URL }))}`;
+    const vscodeInstall = `https://vscode.dev/redirect?url=${encodeURIComponent(vscodeLink)}`;
+</script>
+
 <div class="pb-4 pt-12 px-4 sm:px-14 w-full max-w-4xl mx-auto leading-[1.8] text-2xl font-book">
 
     <h1 class="text-2xl font-semibold mb-4">Packages</h1>
 
-    <p class="mb-4">Ibaldo Icons is available as framework components for React, Svelte, Vue and React Native.</p>
+    <p class="mb-4">Ibaldo Icons is available as framework components for React, Svelte, Vue and React Native. Using an AI agent? <a class="hover:text-indigo-500 underline" href="/mcp">Connect the MCP</a> and it writes the imports for you.</p>
     <p class="mb-4">Each package ships the full icon set as individual components — tree-shakeable, typed, and ready to use.</p>
 
     <h2 class="font-semibold mb-2 mt-8">React</h2>
@@ -134,9 +144,14 @@ import Play from '@ibaldo/icons-react/icons/Play';</code></pre>
 
     <h2 id="mcp" class="font-semibold mb-2 mt-8">AI agents (MCP)</h2>
 
-    <p class="mb-4">Ibaldo Icons has a hosted MCP server, so AI agents like Claude and Cursor can search the library and get the exact icon instead of guessing names. Nothing to install, no key. It is read-only.</p>
+    <p class="mb-4">Ibaldo Icons has a hosted MCP server, so AI agents like Claude and Cursor can search the library and get the exact icon instead of guessing names. Nothing to install, no key. It is read-only. <a class="hover:text-indigo-500 underline" href="/mcp">More about the MCP</a>.</p>
 
-    <pre class="text-base bg-gray-100 p-4 overflow-x-auto mb-4 leading-relaxed"><code>https://icons.ibald.ooo/mcp</code></pre>
+    <pre class="text-base bg-gray-100 p-4 overflow-x-auto mb-4 leading-relaxed"><code>{MCP_URL}</code></pre>
+
+    <div class="install-buttons mb-8">
+        <a class="install-button" href={cursorInstall}>Add to Cursor</a>
+        <a class="install-button" href={vscodeInstall} target="_blank" rel="noopener">Add to VS Code</a>
+    </div>
 
     <p class="mb-4">Claude Code:</p>
 
@@ -144,7 +159,15 @@ import Play from '@ibaldo/icons-react/icons/Play';</code></pre>
 
     <p class="mb-4">Claude.ai and Claude Desktop: Settings → Connectors → Add custom connector, then paste the URL.</p>
 
-    <p class="mb-4">Cursor: add it to <code class="text-lg bg-gray-100 px-1.5 py-0.5 rounded">.cursor/mcp.json</code>.</p>
+    <p class="mb-4">VS Code: add it to <code class="text-lg bg-gray-100 px-1.5 py-0.5 rounded">.vscode/mcp.json</code>.</p>
+
+    <pre class="text-base bg-gray-100 p-4 overflow-x-auto mb-4 leading-relaxed"><code>&#123;
+  "servers": &#123;
+    "ibaldo-icons": &#123; "type": "http", "url": "https://icons.ibald.ooo/mcp" &#125;
+  &#125;
+&#125;</code></pre>
+
+    <p class="mb-4">Cursor, Windsurf and most other apps: add it to their MCP config file (<code class="text-lg bg-gray-100 px-1.5 py-0.5 rounded">.cursor/mcp.json</code> in Cursor).</p>
 
     <pre class="text-base bg-gray-100 p-4 overflow-x-auto mb-4 leading-relaxed"><code>&#123;
   "mcpServers": &#123;
@@ -176,4 +199,20 @@ import Play from '@ibaldo/icons-react/icons/Play';</code></pre>
         padding: 0;
         border-radius: 0;
     }
+
+    /* Same look as the request page's post button */
+    .install-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .install-button {
+        display: inline-flex;
+        align-items: center;
+        height: 48px;
+        padding: 0 1.25rem;
+        font-size: 16px;
+        color: white;
+        background: #0900FF;
+        border-radius: var(--r-sm);
+        text-decoration: none;
+        transition: background-color 0.15s ease;
+    }
+    .install-button:hover { background: #0700CC; color: white; }
 </style>

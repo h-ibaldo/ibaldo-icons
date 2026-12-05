@@ -436,6 +436,11 @@
   }, {});
 </script>
 
+<svelte:head>
+    <title>Ibaldo Icons · Your AI has no taste in icons. Lend it yours.</title>
+    <meta name="description" content="6,325 hand-drawn, opinionated line icons your AI agent can actually search. Free MCP for Claude, Cursor and VS Code. Packages for React, Svelte, Vue and React Native." />
+</svelte:head>
+
 <style>
   .icon-wrapper {
     /* Use CSS variable from parent grid for size - no per-icon updates needed */
@@ -734,8 +739,8 @@
                     {#if icon === HERO}
                       <div class="hero-text-cols flex items-center justify-center text-center sm:p-4 text-grid-cell" style="grid-column: span {heroSpan};">
                         <p class="text-sm font-normal leading-relaxed text-black text-center">
-                          <a class="text-inherit hover:text-indigo-500 transition-all duration-200 ease-in-out" href="{base}/about">
-                            Icons made with conviction. <br>Multiple designs per concept. <br>For designers who refuse to settle.
+                          <a class="text-inherit hover:text-indigo-500 transition-all duration-200 ease-in-out" href="{base}/mcp">
+                            Your AI has no taste in icons. <br>Lend it yours. <br>Hand-drawn, opinionated, readable by agents.
                           </a>
                         </p>
                       </div>

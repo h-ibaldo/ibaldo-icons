@@ -18,10 +18,10 @@
 	"homepage": "https://icons.ibald.ooo",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/h-ibaldo/primor-icons.git"
+		"url": "https://github.com/h-ibaldo/ibaldo-icons.git"
 	},
 	"bugs": {
-		"url": "https://github.com/h-ibaldo/primor-icons/issues"
+		"url": "https://github.com/h-ibaldo/ibaldo-icons/issues"
 	},
 	"scripts": {
 		"dev": "vite dev",
