@@ -437,11 +437,11 @@
 </script>
 
 <svelte:head>
-    <title>Ibaldo Icons · Your AI has no taste in icons. Lend it yours.</title>
-    <meta property="og:title" content="Your AI has no taste in icons. Lend it yours." />
-    <meta property="og:description" content="6,325 hand-drawn, opinionated line icons your AI agent can actually search. Free MCP for Claude, Cursor and VS Code." />
+    <title>Ibaldo Icons · Icons are opinions. Pick yours.</title>
+    <meta property="og:title" content="Icons are opinions. Pick yours." />
+    <meta property="og:description" content="Over 6,000 hand-drawn line icons with several drawings per idea, so the choice stays yours. Free, MIT." />
     <meta property="og:url" content="https://icons.ibald.ooo/" />
-    <meta name="description" content="6,325 hand-drawn, opinionated line icons your AI agent can actually search. Free MCP for Claude, Cursor and VS Code. Packages for React, Svelte, Vue and React Native." />
+    <meta name="description" content="Over 6,000 hand-drawn line icons with several drawings per idea, so the choice stays yours. Free, MIT. React, Svelte, Vue, React Native and an MCP server." />
 </svelte:head>
 
 <style>
@@ -742,8 +742,8 @@
                     {#if icon === HERO}
                       <div class="hero-text-cols flex items-center justify-center text-center sm:p-4 text-grid-cell" style="grid-column: span {heroSpan};">
                         <p class="text-sm font-normal leading-relaxed text-black text-center">
-                          <a class="text-inherit hover:text-indigo-500 transition-all duration-200 ease-in-out" href="{base}/mcp">
-                            Your AI has no taste in icons. <br>Lend it yours. <br>Hand-drawn, opinionated, readable by agents.
+                          <a class="text-inherit hover:text-indigo-500 transition-all duration-200 ease-in-out" href="{base}/about">
+                            Icons are opinions. <br>Pick yours. <br>Hand-drawn options, <br>not defaults.
                           </a>
                         </p>
                       </div>
