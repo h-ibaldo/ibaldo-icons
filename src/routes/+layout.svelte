@@ -18,7 +18,7 @@
 	<meta property="og:image" content="https://icons.ibald.ooo/og.png" />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
-	<meta property="og:image:alt" content="Your AI has no taste in icons. Lend it yours. Six different hand-drawn bells." />
+	<meta property="og:image:alt" content="Icons are opinions. Pick yours. Seven hand-drawn bells, each one different." />
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:image" content="https://icons.ibald.ooo/og.png" />
 </svelte:head>
