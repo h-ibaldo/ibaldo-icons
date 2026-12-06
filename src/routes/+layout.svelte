@@ -7,6 +7,15 @@
 
 <svelte:head>
 	<link rel="stylesheet" href="https://use.typekit.net/kmw8mks.css">
+	<!-- Share preview (links on X, LinkedIn, Slack...) -->
+	<meta property="og:site_name" content="Ibaldo Icons" />
+	<meta property="og:type" content="website" />
+	<meta property="og:image" content="https://icons.ibald.ooo/og.png" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content="Your AI has no taste in icons. Lend it yours. Six different hand-drawn bells." />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:image" content="https://icons.ibald.ooo/og.png" />
 </svelte:head>
 <div class="min-h-screen flex flex-col justify-between">
 <div>
