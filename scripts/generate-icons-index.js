@@ -4,7 +4,7 @@
  * Names, tags, descriptions and categories all come from metadata/icons/
  * through scripts/utils/icon-names.cjs, the same source the React and Svelte
  * packages use. No AI calls happen here: naming is done ahead of time
- * (see NAMING-GUIDE.md).
+ * (see docs/NAMING-GUIDE.md).
  */
 
 import { promises as fs } from 'fs';
