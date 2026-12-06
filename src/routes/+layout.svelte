@@ -2,6 +2,11 @@
 	import '../app.css';
 	import { base } from '$app/paths';
 	import HeaderNavigation from '$lib/components/HeaderNavigation.svelte';
+	import { dev } from '$app/environment';
+	import { injectAnalytics } from '@vercel/analytics/sveltekit';
+
+	// Cookie-free page views (Vercel Analytics); off in local dev
+	injectAnalytics({ mode: dev ? 'development' : 'production' });
 	let { children } = $props();
 </script>
 
@@ -28,7 +33,9 @@
 
 <footer class="site-footer mt-12 pb-4 px-4 flex flex-col items-center text-center">
 	<p class="text-black">Designed by <a href="https://www.ibald.ooo" class="underline hover:text-indigo-500">Henrique Ibaldo</a></p>
-	<nav class="footer-links mt-12 flex gap-6 text-gray-500" aria-label="Legal">
+	<nav class="footer-links mt-12 flex gap-6 text-gray-500" aria-label="Footer">
+		<a href="https://github.com/h-ibaldo/ibaldo-icons" class="hover:text-gray-900" target="_blank" rel="noopener">GitHub</a>
+		<a href="https://www.npmjs.com/org/ibaldo" class="hover:text-gray-900" target="_blank" rel="noopener">npm</a>
 		<a href="{base}/license" class="hover:text-gray-900">License</a>
 		<a href="{base}/privacy" class="hover:text-gray-900">Privacy</a>
 		<a href="{base}/terms" class="hover:text-gray-900">Terms</a>
