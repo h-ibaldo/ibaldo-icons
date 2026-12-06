@@ -438,6 +438,9 @@
 
 <svelte:head>
     <title>Ibaldo Icons · Your AI has no taste in icons. Lend it yours.</title>
+    <meta property="og:title" content="Your AI has no taste in icons. Lend it yours." />
+    <meta property="og:description" content="6,325 hand-drawn, opinionated line icons your AI agent can actually search. Free MCP for Claude, Cursor and VS Code." />
+    <meta property="og:url" content="https://icons.ibald.ooo/" />
     <meta name="description" content="6,325 hand-drawn, opinionated line icons your AI agent can actually search. Free MCP for Claude, Cursor and VS Code. Packages for React, Svelte, Vue and React Native." />
 </svelte:head>
 
