@@ -148,7 +148,7 @@ The system is production-ready! You can:
 
 ## 📚 Documentation
 
-- Read [README.md](./README.md) for complete overview
+- Read [PIPELINE.md](./PIPELINE.md) for complete overview
 - Check [QUICK-START.md](./QUICK-START.md) for examples
 - See [WORKFLOW.md](./WORKFLOW.md) for detailed workflow
 - Review [TEST-RESULTS.md](./TEST-RESULTS.md) for validation

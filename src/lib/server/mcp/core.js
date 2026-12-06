@@ -17,7 +17,7 @@ const PACKAGES = {
 };
 const FORMATS = ['svg', ...Object.keys(PACKAGES)];
 
-// Words from NAMING-GUIDE.md, used to label the parts of a name.
+// Words from docs/NAMING-GUIDE.md, used to label the parts of a name.
 const TWO_WORD_FAMILIES = [
 	'AvatarHead',
 	'AvatarFace',
@@ -47,7 +47,7 @@ const STYLES = new Set(
 	)
 );
 // Words people (and agents) type -> the words the names use. From the synonym
-// table in NAMING-GUIDE.md plus common UI intents.
+// table in docs/NAMING-GUIDE.md plus common UI intents.
 const SYNONYMS = {
 	envelope: ['mail'],
 	email: ['mail'],

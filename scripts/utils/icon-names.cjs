@@ -7,7 +7,7 @@
  *
  * Icons without metadata, invalid names and duplicate names still get a
  * deterministic, valid name so builds never break, and each case is reported
- * so it can be fixed in the metadata (see NAMING-GUIDE.md).
+ * so it can be fixed in the metadata (see docs/NAMING-GUIDE.md).
  *
  * CommonJS on purpose: the package build scripts are CommonJS, and ESM scripts
  * can import it too (`import iconNames from './utils/icon-names.cjs'`).
@@ -88,7 +88,7 @@ function loadIconNames({ quiet = false } = {}) {
     icons.push({ filename, file: path.join(ICONS_DIR, `${filename}.svg`), name, metadata });
   }
 
-  // Aliases: old names kept for one major version (NAMING-GUIDE.md, "Renaming").
+  // Aliases: old names kept for one major version (docs/NAMING-GUIDE.md, "Renaming").
   // An alias is dropped if it is not a valid name, equals a current name, or
   // was already claimed by another icon.
   const aliasOwner = new Map();
@@ -109,7 +109,7 @@ function loadIconNames({ quiet = false } = {}) {
   }
 
   if (!quiet && problems.length) {
-    console.warn(`\n⚠️  ${problems.length} naming problems (fix in metadata/icons/, see NAMING-GUIDE.md):`);
+    console.warn(`\n⚠️  ${problems.length} naming problems (fix in metadata/icons/, see docs/NAMING-GUIDE.md):`);
     for (const p of problems) console.warn(`   - ${p}`);
     console.warn('');
   }

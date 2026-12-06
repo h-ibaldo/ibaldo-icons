@@ -7,7 +7,7 @@
  * 1. Scan for new/changed icons in src/icons/raw/
  * 2. Optimize SVGs (safe mode)
  * 3. Copy to static/icons/optimized/
- * 4. Report icons that still need a name (see NAMING-GUIDE.md)
+ * 4. Report icons that still need a name (see docs/NAMING-GUIDE.md)
  * 5. Build React package
  * 6. Build Svelte package
  * 7. Generate icons-index.json
@@ -260,7 +260,7 @@ async function main() {
   if (unnamed.length > 0) {
     console.warn(`\n⚠️  ${unnamed.length} icon(s) have no metadata yet:`);
     unnamed.slice(0, 20).forEach((p) => console.warn(`   - ${path.basename(p)}`));
-    console.warn('   Name them following NAMING-GUIDE.md, then run: npm run name:apply <batch.json>');
+    console.warn('   Name them following docs/NAMING-GUIDE.md, then run: npm run name:apply <batch.json>');
   }
 
   // Step 6: Build packages
