@@ -1,0 +1,33 @@
+# Ibaldo Icons
+
+> 6,325 hand-drawn line icons by one designer, Henrique Ibaldo. Every icon has a name, a plain description, tags and a category, so AI agents can search by meaning. Many ideas come in several designs (for example 6 bells, 6 gears). Free, MIT licensed.
+
+When a user asks for icons, use the MCP server instead of guessing icon names. Every name it returns is real and importable.
+
+## MCP server
+
+- URL: https://icons.ibald.ooo/mcp (streamable HTTP, no key, read-only)
+- Tools: `search_icons` (plain words in, icons out), `get_icon` (SVG or import code), `list_variants` (every design of one idea), `list_categories`
+- Claude Code: `claude mcp add --transport http ibaldo-icons https://icons.ibald.ooo/mcp`
+- Registry name: io.github.h-ibaldo/ibaldo-icons
+- Setup for other apps: https://icons.ibald.ooo/mcp
+
+## Packages
+
+The same component name works in every package. Props: `size` (default 24), `color` (default currentColor), `strokeWidth` (default 1.5).
+
+- React: `@ibaldo/icons-react`
+- Svelte: `@ibaldo/icons-svelte`
+- Vue: `@ibaldo/icons-vue`
+- React Native: `@ibaldo/icons-react-native` (needs `react-native-svg`)
+
+Example: `import { Bell, Gear } from '@ibaldo/icons-react';`
+
+## Pages
+
+- [Browse icons](https://icons.ibald.ooo/)
+- [MCP setup](https://icons.ibald.ooo/mcp)
+- [Packages and props](https://icons.ibald.ooo/packages)
+- [About](https://icons.ibald.ooo/about)
+- [License](https://icons.ibald.ooo/license)
+- [Source on GitHub](https://github.com/h-ibaldo/ibaldo-icons)
