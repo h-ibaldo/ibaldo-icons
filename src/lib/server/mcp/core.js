@@ -246,11 +246,12 @@ function snippet(name, format) {
 	return `// needs react-native-svg\nimport { ${name} } from '${pkg}';\n\n<${name} size={24} color="#111" strokeWidth={1.5} />`;
 }
 
-export const INSTRUCTIONS = `Ibaldo Icons: about {COUNT} line icons (MIT) with predictable names.
+export const INSTRUCTIONS = `Ibaldo Icons: about {COUNT} hand-drawn line icons (MIT) with predictable names. Many ideas are drawn several ways on purpose, so the user can choose.
 How to use:
 1. search_icons with plain words ("notification bell clock"). Pick a name from the results.
 2. get_icon with that name and the format you need: "svg", "react", "svelte", "vue" or "react-native".
 3. list_variants when you want every version of one drawn object (all Bell icons) to pick the exact one.
+Choosing: when the look matters (a new screen, a brand, a key action), show the user 2 to 4 variants from list_variants and let them pick, instead of choosing for them. For routine icons, use the base drawing (the name with no style word).
 Names: <Family><Variant?><Badge?><Direction?><Container?><Style?>, e.g. BellXCircleRim = bell, X badge in a circle, Rim style. Old names (aliases) still resolve to the current name; always use the current name.
 Icons are 24x24, stroke currentColor, round caps and joins, default stroke width 1.5. The packages (@ibaldo/icons-react, -svelte, -vue, -react-native) take size, color and strokeWidth props. Never invent icon names: search first.`;
 
