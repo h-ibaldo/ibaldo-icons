@@ -1,8 +1,8 @@
 # Ibaldo Icons
 
-> 6,325 hand-drawn line icons by one designer, Henrique Ibaldo. Every icon has a name, a plain description, tags and a category, so AI agents can search by meaning. Many ideas come in several designs (for example 6 bells, 6 gears). Free, MIT licensed.
+> Over 6,000 hand-drawn line icons by one designer, Henrique Ibaldo, and growing. Many ideas are drawn several ways on purpose (a bell is drawn seven ways; 36 faces instead of one default person), so the user picks the one that fits. Every icon has a name, a plain description, tags and a category, so AI agents can search by meaning. Free, MIT licensed.
 
-When a user asks for icons, use the MCP server instead of guessing icon names. Every name it returns is real and importable.
+When a user asks for icons, use the MCP server instead of guessing icon names. Every name it returns is real and importable. When the look matters, show the user a few variants (list_variants) and let them choose.
 
 ## MCP server
 
