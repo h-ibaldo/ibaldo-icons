@@ -3,18 +3,20 @@
 </svelte:head>
 
 <script>
-    // Requests are public posts on X: they spread the library, and likes
-    // decide what gets drawn first.
+    // Requests are public posts on X or Threads: they spread the library,
+    // and likes decide what gets drawn first.
     const HANDLE = 'ibaldo';
+    const THREADS_HANDLE = 'hibaldo';
     const HASHTAG = 'ibaldoicons';
     const SITE = 'https://icons.ibald.ooo';
 
     let concept = '';
 
-    $: text = concept.trim()
-        ? `@${HANDLE} I need a "${concept.trim()}" icon in Ibaldo Icons 🙏\n\nLike this post if you want it too.\n\n#${HASHTAG} ${SITE}`
-        : '';
+    const compose = (handle, c) =>
+        `@${handle} I need a "${c}" icon in Ibaldo Icons 🙏\n\nLike this post if you want it too.\n\n#${HASHTAG} ${SITE}`;
+    $: text = concept.trim() ? compose(HANDLE, concept.trim()) : '';
     $: postUrl = `https://x.com/intent/post?text=${encodeURIComponent(text)}`;
+    $: threadsUrl = `https://www.threads.com/intent/post?text=${encodeURIComponent(concept.trim() ? compose(THREADS_HANDLE, concept.trim()) : '')}`;
     $: votesUrl = `https://x.com/search?q=${encodeURIComponent('#' + HASHTAG)}&f=top`;
 </script>
 
@@ -24,14 +26,14 @@
 
     <p class="mb-8">
         Missing an icon? Ask for it in public.<br>
-        Requests are posts on X.
+        Requests are posts on X or Threads.
     </p>
 
     <h2 class="mb-2 font-semibold">How it works</h2>
 
     <ol class="list-decimal list-inside mb-8">
-        <li>Follow <a class="hover:text-indigo-500 underline" href="https://x.com/{HANDLE}" target="_blank" rel="noopener">@{HANDLE}</a> on X</li>
-        <li>Post your request with <span class="font-semibold">#{HASHTAG}</span> (the button below writes it for you)</li>
+        <li>Follow <a class="hover:text-indigo-500 underline" href="https://x.com/{HANDLE}" target="_blank" rel="noopener">@{HANDLE}</a> on X or <a class="hover:text-indigo-500 underline" href="https://www.threads.com/@{THREADS_HANDLE}" target="_blank" rel="noopener">@{THREADS_HANDLE}</a> on Threads</li>
+        <li>Post your request with <span class="font-semibold">#{HASHTAG}</span> (the buttons below write it for you)</li>
         <li>When it ships, you get a reply with the icon</li>
     </ol>
 
@@ -47,7 +49,8 @@
                 autocomplete="off"
                 class="concept-input"
             />
-            <button type="submit" class="post-button" disabled={!concept.trim()}>Post request on X</button>
+            <button type="submit" class="post-button" disabled={!concept.trim()}>Post on X</button>
+            <button type="button" class="post-button" disabled={!concept.trim()} on:click={() => window.open(threadsUrl, '_blank', 'noopener')}>Post on Threads</button>
         </div>
         {#if text}
             <pre class="preview">{text}</pre>
