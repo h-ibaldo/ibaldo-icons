@@ -11,16 +11,16 @@
 </script>
 
 <svelte:head>
-    <title>Give your agent taste · Ibaldo Icons</title>
-    <meta name="description" content="Your AI has no taste in icons. Connect Ibaldo Icons to Claude, Cursor or VS Code and your agent picks from 6,325 hand-drawn icons, with working code. Free, no key." />
+    <title>Let your agent show you the options · Ibaldo Icons</title>
+    <meta name="description" content="Connect Ibaldo Icons to Claude, Cursor or VS Code. Your agent searches over 6,000 hand-drawn icons, shows you every drawing of an idea, and returns working code. Free, no key." />
 </svelte:head>
 
 <div class="pb-4 pt-12 px-4 sm:px-14 w-full max-w-4xl mx-auto leading-[1.8] text-2xl font-book">
 
-    <h1 class="text-2xl font-semibold mb-4">Give your agent taste</h1>
+    <h1 class="text-2xl font-semibold mb-4">Let your agent show you the options</h1>
 
-    <p class="mb-4">Left alone, AI picks icons the way it picks everything: the most average option it has seen. The same few shapes, in every app it builds. Sometimes it invents a name that doesn't exist, and the build breaks.</p>
-    <p class="mb-8">Ibaldo Icons gives it something better to choose from. 6,325 hand-drawn icons, each one named, described and tagged, so your agent finds the right one by meaning. It does the searching. You keep the taste.</p>
+    <p class="mb-4">Left alone, AI takes the first icon it finds. The same few shapes, in every app it builds. Sometimes it invents a name that doesn't exist, and the build breaks.</p>
+    <p class="mb-8">Connect Ibaldo Icons and your agent searches over 6,000 hand-drawn icons by meaning, lists every drawing of an idea, and hands you the choice. It does the searching. You pick.</p>
 
     <h2 class="font-semibold mb-2">Connect</h2>
 
@@ -42,7 +42,7 @@
 
     <h2 class="font-semibold mb-2">What your agent gets</h2>
 
-    <p class="mb-4"><span class="font-semibold">Opinions, not defaults.</span> Many ideas exist in several designs. Your agent shows you the options instead of settling for the first one.</p>
+    <p class="mb-4"><span class="font-semibold">Options, not defaults.</span> Many ideas exist in several designs. Your agent shows you the options instead of settling for the first one.</p>
     <p class="mb-4"><span class="font-semibold">One hand.</span> Every icon is drawn by the same designer. Whatever your agent picks, it fits the rest.</p>
     <p class="mb-4"><span class="font-semibold">Words it understands.</span> Every icon has a plain description and tags. Your agent searches by meaning, not by guessing file names.</p>
     <p class="mb-4"><span class="font-semibold">Names that hold.</span> Real names, and old names keep working. No imports of icons that don't exist.</p>
