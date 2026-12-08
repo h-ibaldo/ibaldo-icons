@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.h-ibaldo/ibaldo-icons",
   "title": "Ibaldo Icons",
-  "description": "Your AI has no taste in icons. Lend it yours. 6,325 hand-drawn icons, SVG and code. Free, no key.",
+  "description": "Hand-drawn line icons with several drawings per idea. Search, compare, get SVG or code. Free.",
   "repository": {
     "url": "https://github.com/h-ibaldo/ibaldo-icons",
     "source": "github"
   },
   "websiteUrl": "https://icons.ibald.ooo",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
