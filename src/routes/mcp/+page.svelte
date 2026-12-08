@@ -61,7 +61,7 @@
     <p class="mb-4">“Show me every bell in Ibaldo Icons and pick the one that fits a calm app.”</p>
     <p class="mb-8">“Add a settings icon from Ibaldo Icons. Not the usual gear. Show me what else there is.”</p>
 
-    <p class="mb-8">Listed in the official MCP Registry as <code class={code}>io.github.h-ibaldo/ibaldo-icons</code>.</p>
+    <p class="mb-8">Listed in the official MCP Registry as <code class={code}>io.github.h-ibaldo/ibaldo-icons</code>, and on <a href="https://glama.ai/mcp/connectors/io.github.h-ibaldo/ibaldo-icons" class="underline hover:text-indigo-500" target="_blank" rel="noopener">Glama</a>, where you can browse its tools.</p>
 </div>
 
 <style>
